@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 380px;
+            background-color: white;
+            border-radius: 18px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border: 2px solid #e5e7eb;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            height: 120px;
+        }
+
+        .profile {
+            margin-top: -65px;
+        }
+
+        .profile img {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: #1e293b;
+            margin-top: 12px;
+        }
+
+        .subtitle {
+            color: #6366f1;
+            margin: 7px 0 15px;
+            font-weight: bold;
+        }
+
+        .intro {
+            padding: 0 25px;
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .details {
+            background-color: #f8fafc;
+            margin: 20px;
+            padding: 18px;
+            border-radius: 12px;
+            text-align: left;
+        }
+
+        .details h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 7px;
+        }
+
+        .details p {
+            font-size: 14px;
+            color: #334155;
+            margin: 10px 0;
+        }
+
+        .contact {
+            background-color: #1e293b;
+            color: white;
+            padding: 18px;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .contact h3 {
+            color: #93c5fd;
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            padding: 12px;
+            color: #64748b;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="header"></div>
+
+        <div class="profile">
+            <img src="profile.png" alt="Profile Photo">
+        </div>
+
+        <h2>Chinmay Das Saibik</h2>
+        <p class="subtitle">Student of Computer Science & Engineering</p>
+
+        <p class="intro">
+            Hello! I am a passionate Computer Science student.
+            I love learning new technologies, programming,
+            and exploring creative ideas.
+        </p>
+
+        <div class="details">
+
+            <h3>Educational Information</h3>
+
+            <p><b>University:</b> Leading University</p>
+            <p><b>Department:</b> Computer Science & Engineering</p>
+            <p><b>Degree:</b> B.Sc. in CSE</p>
+            
+
+        </div>
+
+        <div class="contact">
+
+            <h3>Contact Information</h3>
+
+            <p>📧 Email: saibikdas252@gmail.com</p>
+            <p>📱 Phone: 01925387793</p>
+            <p>📍 Address: Sylhet, Bangladesh</p>
+
+        </div>
+
+        <div class="footer">
+            © 2026 | Personal Profile Card
+        </div>
+
+    </div>
+
+</body>
+</html>
